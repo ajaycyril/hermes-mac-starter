@@ -1,0 +1,9 @@
+{
+  "model": {"provider": "splash-local", "default": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS", "base_url": "http://127.0.0.1:18080/v1", "context_length": 65536},
+  "providers": {"splash-local": {"api": "http://127.0.0.1:18080/v1", "models": ["unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS"], "discover_models": false, "key_env": "HERMES_LOCAL_KEY", "extra_body": {"max_tokens": 1536}}},
+  "agent": {"max_turns": 10, "run_budget_seconds": 240, "reasoning_effort": "none"},
+  "delegation": {"max_concurrent_children": 1, "max_spawn_depth": 1, "orchestrator_enabled": false, "fallback_providers": [], "subagent_auto_approve": false},
+  "display": {"tool_progress": "all"},
+  "approvals": {"mode": "smart", "cron_mode": "deny", "unattended_mode": "deny"},
+  "fallback_model": []
+}

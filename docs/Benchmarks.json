@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-07",
+  "host": "Apple M4 Pro, 24 GiB unified memory",
+  "scope": "Historical synthetic acceptance tests; individual observations, not averages or a ChatGPT comparison",
+  "greetings_seconds": [5.104,3.610,9.208,3.446,4.138,2.737],
+  "company_handoff_seconds": 65.568,
+  "company_handoff_local_worker_seconds": 19.03,
+  "company_handoff_cloud_reviewer_seconds": 5.34,
+  "parallel_local_worker_seconds": 8.78,
+  "parallel_cloud_worker_seconds": 4.54,
+  "parallel_batch_seconds": 8.87,
+  "parallel_whole_task_seconds": 24.744,
+  "checkpoint_audit_seconds": 10.705,
+  "restart_checkpoint_recovery_seconds": 6.895,
+  "unproven": ["multi-day unattended operation", "near-maximum-context answer quality", "long thermal soak", "universal ChatGPT parity"],
+  "privacy": "Private session transcripts, account identifiers and user memory are not redistributed."
+}

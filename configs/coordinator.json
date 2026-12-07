@@ -1,0 +1,18 @@
+{
+  "agent": {"max_turns": 60, "run_budget_seconds": 1800, "reasoning_effort": "medium"},
+  "max_concurrent_sessions": 2,
+  "delegation": {
+    "backend": "profile_routes",
+    "backends": {"profile_routes": {"profiles": [
+      {"name": "local", "description": "Local worker: extract, classify or summarize supplied material. One local generation. Short brief, compact output. Do not assign hard reasoning or browser control."},
+      {"name": "reviewer", "description": "Cloud reviewer: independently check evidence, assumptions and acceptance criteria after dependent work completes."},
+      {"name": "coder", "description": "Cloud coding specialist: bounded implementation or review with explicit files and tests."}
+    ]}},
+    "max_concurrent_children": 2, "max_spawn_depth": 2, "max_iterations": 10,
+    "child_timeout_seconds": 240, "subagent_auto_approve": false,
+    "fallback_providers": [], "orchestrator_enabled": true
+  },
+  "display": {"tool_progress": "all"},
+  "approvals": {"mode": "smart", "cron_mode": "deny", "unattended_mode": "deny", "smart_policy": "Allow scoped benign local reads and edits. Ask before publishing, sending messages, purchasing, destructive changes, public uploads or security changes. Never disclose credentials. Use cloud context only within the user's authorized scope."},
+  "fallback_model": []
+}

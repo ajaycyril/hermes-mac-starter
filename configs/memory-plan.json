@@ -1,0 +1,9 @@
+{
+  "status": "Design reference, not an executable Hindsight configuration",
+  "banks": {"personal-private": "PersonalOS", "content-os": "ContentOS", "agentic-company": "CompanyOS", "shared-intelligence": "Research"},
+  "recall_max_tokens": 4096,
+  "recall_query_max_characters": 4000,
+  "recall_timeout_seconds": 20,
+  "automatic_retention": false,
+  "retention_policy": "Review durable facts, preserve sources and dates, correct stale claims. Bank separation is organizational; configure service authorization separately."
+}
